@@ -51,7 +51,7 @@ npx swahili-lang [filename]
 
 ### Language Guide
 
-1. [Introduction](./guide/01-introduction.md)
+1. [Introduction](./introduction)
 2. [Grammar and types](./guide/02-grammar-and-types.md)
 3. [Control flow and error handling](./guide/03-control-flow.md)
 4. [Loops and iterations](./guide/04-loops.md)
