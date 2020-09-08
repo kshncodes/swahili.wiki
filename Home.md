@@ -51,19 +51,19 @@ npx swahili-lang [filename]
 
 ### Language Guide
 
-1. [Introduction](./wiki/guide/01-introduction.md)
-2. [Grammar and types](./wiki/guide/02-grammar-and-types.md)
-3. [Control flow and error handling](./wiki/guide/03-control-flow.md)
-4. [Loops and iterations](./wiki/guide/04-loops.md)
-5. [Functions](./wiki/guide/05-functions.md)
-6. [Expressions and operators](./wiki/guide/06-expressions.md)
-7. [Numbers and dates](./wiki/guide/07-numbers-and-dates.md)
+1. [Introduction](./guide/01-introduction.md)
+2. [Grammar and types](./guide/02-grammar-and-types.md)
+3. [Control flow and error handling](./guide/03-control-flow.md)
+4. [Loops and iterations](./guide/04-loops.md)
+5. [Functions](./guide/05-functions.md)
+6. [Expressions and operators](./guide/06-expressions.md)
+7. [Numbers and dates](./guide/07-numbers-and-dates.md)
 
 ### References
 
 - [Grammar](./wiki/ref/grammar.md)
-- [Built-in functions](./wiki/ref/built-in-functions.md)
-- [Constants](./wiki/ref/constants.md)
+- [Built-in functions](./ref/built-in-functions.md)
+- [Constants](./ref/constants.md)
 
 ---
 
